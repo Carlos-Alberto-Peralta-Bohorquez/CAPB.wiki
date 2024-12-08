@@ -17,15 +17,15 @@ Crud 5     Alta, Baja y Modificación de Registro día x día
 Crud 6     Alta, Baja y Modificación de Requisiciones                
 Crud 7     Alta, Baja y Modificación de Clientes                   
 
-Interfaz 1   Alta de Recolocaciones                   
-Interfaz 2   Alta de Permisos y vacaciones        
-Interfaz 3   Alta de Incidencias empleado                               
-Interfaz 4   Alta de Incidencias obra                  
-Interfaz 5   Alta de Registros día x día              
-Interfaz 6   Alta de Requisiciones                      
-Interfaz 7   Alta de Clientes      
+Interfaz 1     Alta de Recolocaciones                   
+Interfaz 2     Alta de Permisos y vacaciones        
+Interfaz 3     Alta de Incidencias empleado                               
+Interfaz 4     Alta de Incidencias obra                  
+Interfaz 5     Alta de Registros día x día              
+Interfaz 6     Alta de Requisiciones                      
+Interfaz 7     Alta de Clientes      
 
-<h4>CRUDS</h4> 
+<h1>CRUDS</h1> 
 
 El primer crud es de alta baja y modificacion de registros de empleados y esta conectado con la base de datos 01empleados, en este crud los datos analizar editar y eliminar son el id, dni, nombres, habilidades del empleado con los respectivos botones editar amarillo y rojo eliminar
 
@@ -49,7 +49,7 @@ y está conectado con la base de datos 07requisicion, en este crud los datos ana
 El octavo crud es de alta baja y modificación de clientes
 y está conectado con la base de datos 08vclientes, en este crud los datos analizar editar y eliminar son el id, fecha y hora de solicitud de visita, nombre de la obra a visitar , nombre de los visitantes, comentarios y los respetivos botones editar amarillo y rojo eliminar
 
-<h4>INTERFACES</h4>
+<h7>INTERFACES</h7>
 
 La primer interfaz es de alta de recolocaciones
 y está conectado con la base de datos 02recolocaciones
