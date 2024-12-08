@@ -15,5 +15,6 @@ Establecer usuario y contraseña , después cargar los archivos WAR en en aparta
 
 <h1>Opción 2</h1><br> 
 <br> 
-XAMPP XAMPP Control Panel https://www.apachefriends.org/es/download.html<br> Activación de solo servicios de Tomcat Pulsar Actions Start e iniciar un navegador y colocar localhost:8080 e ingresar usuario y contraseña,después cargar los archivos WAR en en apartado de MANAGER APP y en la sección desplegar, archivo WAR a desplegar, examinar y escogemos los archivos necesarios para esa area uno x uno, una vez cargados en la lista superior basta con presionar el boton arrancar para ejecutar el crud o interfaz<br> 
+XAMPP XAMPP Control Panel https://www.apachefriends.org/es/download.html
+<br> Activación de solo servicios de Tomcat Pulsar Actions Start e iniciar un navegador y colocar localhost:8080 e ingresar usuario y contraseña,después cargar los archivos WAR en en apartado de MANAGER APP y en la sección desplegar, archivo WAR a desplegar, examinar y escogemos los archivos necesarios para esa area uno x uno, una vez cargados en la lista superior basta con presionar el boton arrancar para ejecutar el crud o interfaz<br> 
 
