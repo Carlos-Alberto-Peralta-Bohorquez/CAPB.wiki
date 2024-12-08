@@ -47,13 +47,13 @@ y está conectado con la base de datos 07requisicion, en este crud los datos ana
 El octavo crud es de alta baja y modificación de clientes
 y está conectado con la base de datos 08vclientes, en este crud los datos analizar editar y eliminar son el id, fecha y hora de solicitud de visita, nombre de la obra a visitar , nombre de los visitantes, comentarios y los respetivos botones editar amarillo y rojo eliminar
 
-La primer interfaz es de alta baja y modificación de recolocaciones
+La primer interfaz es de alta de recolocaciones
 y está conectado con la base de datos 02recolocaciones
 
-La segunda interfaz es de alta baja y modificación de permisos y vacaciones
+La segunda interfaz es de alta de permisos y vacaciones
 y está conectado con la base de datos 03permisos
 
-La tercera interfaz es de alta baja y modificación de incidencias empleado y
+La tercera interfaz es de alta incidencias empleado y
 Está conectado con la base de datos 04incidenciasem
 
 La cuarta interfaz es de alta de incidencias de obra
@@ -62,7 +62,8 @@ y está conectado con la base de datos 05incidenciasob
 La quinta interfaz es de alta de registro día por día
 y está conectado con la base de datos 06diadia
 
-La sexta interfaz es de alta baja y modificación de requisiciones
+La sexta interfaz es de alta de requisiciones
 y está conectado con la base de datos 07requisicion
 
-La septima y ultima interfaz es de alta baja y modificación de clientes y está conectado con la base de datos 08vclientes                   
+La septima y ultima interfaz es de alta de clientes y 
+está conectado con la base de datos 08vclientes                   
