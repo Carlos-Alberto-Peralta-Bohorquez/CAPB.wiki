@@ -5,6 +5,8 @@
 
 Para editar el sistema se requiere el siguiente software e instrucciones:
 
+<h1>SOFTWARE DE TERCEROS</h1>
+
 Netbeans 23 https://netbeans.apache.org/front/main/download/ Descarga y seguimiento de instrucciones dadas por el instalador.
 
 JDK 23
@@ -19,6 +21,7 @@ https://tomcat.apache.org/download-90.cgi Descarga,Descompresión y guardado en 
 MySQL JBDC Driver - mysql conector 5.1.23 bin.jar https://downloads.mysql.com/archives/c-j/ Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23
 
 bootstrap-theme.css bootstrap-theme.css.map bootstrap-theme.min.css bootstrap-theme.min.css.map bootstrap.css bootstrap.css.map bootstrap.min.css bootstrap.min.css.map https://getbootstrap.com/docs/5.3/getting-started/download/ Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23
+<h1>.SQL</h1>
 
 Creación de tablas en phpmyadmin con los archivos .sql
 
