@@ -1,1 +1,1 @@
-a
+Aquí van las instrucciones de contribuciones futuras.
