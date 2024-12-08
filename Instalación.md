@@ -2,11 +2,11 @@ CRUDS E INTERFACES POR AREA
 
 Habilitación y de equipos para el alojamiento de los cruds e interfaces correspondientes.
 
-EMPLEADOS:     INTERFAZ 01,02,03 <br>
-OBRA:      INTERFAZ 04,05,06<br>
-RECUROS HUMANOS:     CRUDS 00,01,02,03,04,05,07<br>
-PROVEEDORES:    CRUD 06, INTERFAZ 06<br>
-CLIENTES:   INTERFAZ 07<br>
+EMPLEADOS:   <br>  INTERFAZ 01,02,03 <br><br>
+OBRA:    <br>  INTERFAZ 04,05,06<br><br>
+RECUROS HUMANOS:  <br>   CRUDS 00,01,02,03,04,05,07<br><br>
+PROVEEDORES:<br>    CRUD 06, INTERFAZ 06<br><br>
+CLIENTES:  <br> INTERFAZ 07<br><br>
 
 <h1>Opción 1</h1>
 
