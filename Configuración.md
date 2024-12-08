@@ -7,20 +7,20 @@ Para editar el sistema se requiere el siguiente software e instrucciones:
 
 <h1>SOFTWARE DE TERCEROS</h1>
 
-Netbeans 23 https://netbeans.apache.org/front/main/download/ Descarga y seguimiento de instrucciones dadas por el instalador.
+Netbeans 23 <br> https://netbeans.apache.org/front/main/download/ <br>Descarga y seguimiento de instrucciones dadas por el instalador.<br>
 
-JDK 23
-https://www.oracle.com/cis/java/technologies/downloads/#jdk23-windows Descarga y seguimiento de instrucciones dadas por el instalador.
+JDK 23<br>
+https://www.oracle.com/cis/java/technologies/downloads/#jdk23-windows <br>Descarga y seguimiento de instrucciones dadas por el instalador.<br>
 
-XAMPP
-XAMPP Control Panel https://www.apachefriends.org/es/download.html Activación de solo servicios de Apache y Mysql Pulsar Actions Start e iniciar un navegador y colocar localhost después pulsar la sección de phpmyadmin e ingresar usuario y contraseña.
+XAMPP<br>
+XAMPP Control Panel <br>https://www.apachefriends.org/es/download.html<br> Activación de solo servicios de Apache y Mysql <br>Pulsar Actions Start e iniciar un navegador y colocar localhost después pulsar la sección de phpmyadmin e ingresar usuario y contraseña.<br>
 
-Apache tomcat 11 zip windows
-https://tomcat.apache.org/download-90.cgi Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23
+Apache tomcat 11 zip windows<br>
+https://tomcat.apache.org/download-90.cgi <br>Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23<br>
 
-MySQL JBDC Driver - mysql conector 5.1.23 bin.jar https://downloads.mysql.com/archives/c-j/ Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23
+MySQL JBDC Driver - mysql conector 5.1.23 bin.jar <br>https://downloads.mysql.com/archives/c-j/<br>Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23<br>
 
-bootstrap-theme.css bootstrap-theme.css.map bootstrap-theme.min.css bootstrap-theme.min.css.map bootstrap.css bootstrap.css.map bootstrap.min.css bootstrap.min.css.map https://getbootstrap.com/docs/5.3/getting-started/download/ Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23
+bootstrap-theme.css <br>bootstrap-theme.css.map <br>bootstrap-theme.min.css <br>bootstrap-theme.min.css.map <br>bootstrap.css <br>bootstrap.css.map <br>bootstrap.min.css <br>bootstrap.min.css.map <br>https://getbootstrap.com/docs/5.3/getting-started/download/ <br>Descarga,Descompresión y guardado en un directorio conocido y fácil de recordar para uso posterior con la conexión con netbeans 23<br><br>
 <h1>.SQL</h1>
 
 Creación de tablas en phpmyadmin con los archivos .sql
