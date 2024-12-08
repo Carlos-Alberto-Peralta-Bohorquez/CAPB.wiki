@@ -2,11 +2,11 @@ CRUDS E INTERFACES POR AREA
 
 Habilitación y de equipos para el alojamiento de los cruds e interfaces correspondientes.
 
-EMPLEADOS: INTERFAZ 01,02,03 <br>
-OBRA: INTERFAZ 04,05,06
-RECUROS HUMANOS:CRUD 00,01,02,03,04,05,07
-PROVEEDORES:CRUD 06, INTERFAZ 06
-CLIENTES:INTERFAZ 07
+EMPLEADOS:     INTERFAZ 01,02,03 <br>
+OBRA:      INTERFAZ 04,05,06<br>
+RECUROS HUMANOS:     CRUD 00,01,02,03,04,05,07<br>
+PROVEEDORES:    CRUD 06, INTERFAZ 06<br>
+CLIENTES:   INTERFAZ 07<br>
 
 
 
@@ -30,7 +30,7 @@ bootstrap-theme.css bootstrap-theme.css.map bootstrap-theme.min.css bootstrap-th
 
 Creación de tablas en phpmyadmin con los archivos .sql
 
-00 empleados.sql 01 recolocacion.sql 02 permisos.sql 03 incidenciasem.sql 04 incidenciasob.sql 05 diadia.sql 06 requisicion.sql 07 vclientes.sql
+00 empleados.sql <br> 01 recolocacion.sql <br>02 permisos.sql <br>03 incidenciasem.sql <br>04 incidenciasob.sql <br>05 diadia.sql <br>06 requisicion.sql <br>07 vclientes.sql
 
 Una vez ingresado en phpmyadmin dar click en el apartado importar y seleccionar los archivos sql uno por uno en caso de marcar error primero crear la base de datos con el nombre del archivo omitiendo el .sql una vez creada dar click en el enlace la base e ir a la sección de importar y seleccionar el archivo con el mismo nombre de la base de datos.
 
