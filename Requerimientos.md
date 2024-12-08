@@ -3,7 +3,7 @@ JDK 23
 https://www.oracle.com/cis/java/technologies/downloads/#jdk23-windows <br>
 
 XAMPP<br>
-XAMPP Control Panel https://www.apachefriends.org/es/download.html Activación de solo servicios de Apache y Mysql <br>
+XAMPP Control Panel<br> https://www.apachefriends.org/es/download.html <br>
 
 Apache tomcat 11 zip windows<br>
 https://tomcat.apache.org/download-90.cgi <br>
