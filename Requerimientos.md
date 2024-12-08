@@ -12,7 +12,7 @@ MySQL JBDC Driver - mysql conector 5.1.23 bin.jar https://downloads.mysql.com/ar
 
 bootstrap-theme.css <br>bootstrap-theme.css.map <br>bootstrap-theme.min.css <br>bootstrap-theme.min.css.map<br> bootstrap.css <br>bootstrap.css.map bootstrap.min.css <br>bootstrap.min.css.map<br> https://getbootstrap.com/docs/5.3/getting-started/download/ <br>
 
-Archivos .sql<br>
+<h1>Archivos .sql</h1><br>
 <br>
 00 empleados.sql <br>
 01 recolocacion.sql <br>
