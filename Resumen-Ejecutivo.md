@@ -1,12 +1,14 @@
-El proyecto realizado para la constructora consta de 8 cruds y 
+<h1>Introducción</h1>
+
+El proyecto realizado para la constructora consta de 8 CRUDS y 
 7 interfaces de alta para las bases de datos alojadas en phpmyadmin por medio del conector
 de mysql
 
-Se realizó así debido a mayor seguridad y adaptabilidad del sistema, debido a que cada area se le proporcionarán los crud o interfaces necesarios. Además se omitió el uso de login debido a que los dispositivos que se habilitarán para el alojamiento de los cruds e interfaces ya cuentan con una configuración de login, para evitar contratiempos con cada usuarios realizando sus registros 
+Se realizó así debido a mayor seguridad y adaptabilidad del sistema, debido a que cada área se le proporcionarán los crud o interfaces necesarios. Además se omitió el uso de login debido a que los dispositivos que se habilitarán para el alojamiento de los CRUDS e INTERFACES, ya cuentan con una configuración de login, para evitar contratiempos con cada usuarios realizando sus registros 
 en las bases de datos
 
 
-
+<h1>Esquema General</h1>
 
 Crud 0     Alta, Baja y Modificación de Empleados                    
 Crud 1     Alta, Baja y Modificación de Recolocaciones             
@@ -49,7 +51,7 @@ y está conectado con la base de datos 07requisicion, en este crud los datos ana
 El octavo crud es de alta baja y modificación de clientes
 y está conectado con la base de datos 08vclientes, en este crud los datos analizar editar y eliminar son el id, fecha y hora de solicitud de visita, nombre de la obra a visitar , nombre de los visitantes, comentarios y los respetivos botones editar amarillo y rojo eliminar
 
-<h7>INTERFACES</h7>
+<h1>INTERFACES</h1>
 
 La primer interfaz es de alta de recolocaciones
 y está conectado con la base de datos 02recolocaciones
